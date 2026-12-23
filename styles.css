@@ -28,3 +28,24 @@ footer.site a{color:#fff}footer .links{margin-left:auto;display:flex;gap:20px;fl
 .doc{max-width:820px;margin:0 auto;padding:56px 22px 72px}.doc h1{font-size:36px;margin:8px 0 6px}.doc h2{font-size:22px;margin-top:34px}
 .updated{color:var(--muted)}.doc .card{margin-top:26px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero h1{font-size:34px}.nav nav{gap:14px;font-size:14px}.brand small{display:none}}
+html{scroll-behavior:smooth}
+.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(11,60,35,.12)}
+.phone{width:280px;max-width:86vw;margin:0 auto;background:#101613;border-radius:42px;padding:12px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.screen{background:#f4f7f4;border-radius:32px;overflow:hidden;text-align:left;color:var(--ink);min-height:520px}
+.screen .bar{background:linear-gradient(135deg,var(--green2),var(--green));color:#fff;padding:22px 20px 18px}
+.screen .bar img{width:44px;height:44px;border-radius:11px;float:left;margin-right:12px}
+.screen .bar b{font-size:17px}.screen .bar span{display:block;font-size:12px;color:#cfe8d6}
+.screen .body{padding:16px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:10px;font-size:14px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.tile small{color:var(--muted);font-weight:500;display:block}
+.pill{background:#e7f4ec;color:var(--green);border-radius:999px;padding:2px 10px;font-size:11px;font-weight:800}
+.pill.red{background:#fdecec;color:#b3261e}.pill.amber{background:#fff4d6;color:#8a6400}
+.statrow{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}.stat b{font-size:20px;color:var(--green2)}.stat span{display:block;font-size:11px;color:var(--muted)}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:34px;align-items:start}
+.phones figure{margin:0;text-align:center}.phones figcaption{margin-top:16px;color:var(--muted);font-size:14px}
+.phones .screen{min-height:480px}
+.trust{background:#fff;border-bottom:1px solid var(--line);padding:20px 0}
+.trust .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;color:var(--green2);font-weight:700;font-size:14px}
+.trust span{background:#eef6f0;border-radius:999px;padding:7px 16px}
+.arabic{font-size:19px;color:#ffd968;font-weight:700;margin-top:10px}
